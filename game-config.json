@@ -1,0 +1,9 @@
+{
+  "physics": {
+    "gravity": 800,
+    "jumpVelocity": -300,
+    "wallSpeed": 120,
+    "gapSize": 140,
+    "wallSpacing": 350
+  }
+}
